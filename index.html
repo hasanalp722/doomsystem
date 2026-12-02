@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOOMCOOL | Kentsel Isı Adası Etkisini Azaltan Akıllı Yüzey Teknolojisi</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#070d19',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-teal-500 selection:text-white overflow-x-hidden">
+
+    <!-- Üst Navigasyon Çubuğu -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo ve Takım Rozeti -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-400 to-teal-500 flex items-center justify-center text-slate-950 font-bold text-xl shadow-lg shadow-teal-500/20 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-snowflake"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-xl tracking-tight text-white block leading-none">DOOM<span class="text-teal-400">COOL</span></span>
+                        <span class="text-[11px] font-medium tracking-widest text-slate-400 uppercase">Takım DOOM</span>
+                    </div>
+                </a>
+
+                <!-- Masaüstü Menü -->
+                <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-slate-300">
+                    <a href="#genel-tanitim" class="hover:text-teal-400 transition-colors">1. Genel Tanıtım</a>
+                    <a href="#calisma-prensibi" class="hover:text-teal-400 transition-colors">2. Çalışma Prensibi</a>
+                    <a href="#kullanim-alanlari" class="hover:text-teal-400 transition-colors">3. Kullanım Alanları</a>
+                    <a href="#katkilar" class="hover:text-teal-400 transition-colors">4. Katkılar</a>
+                    <a href="#yenilikci-vizyon" class="hover:text-teal-400 transition-colors">5–6. Yenilik & Vizyon</a>
+                    <a href="#satin-alma" class="px-3.5 py-2 rounded-xl bg-sky-500/15 text-sky-300 border border-sky-500/30 hover:bg-sky-500 hover:text-slate-950 transition-all">Satın Al</a>
+                    <a href="#takim" class="px-3.5 py-2 rounded-xl bg-teal-500/15 text-teal-300 border border-teal-500/30 hover:bg-teal-500 hover:text-slate-950 transition-all">DOOM Takımı</a>
+                </nav>
+
+                <!-- Mobil Menü Butonu -->
+                <button id="mobile-menu-btn" aria-label="Menüyü Aç" class="lg:hidden p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobil Açılır Menü -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-5 space-y-1.5">
+            <a href="#genel-tanitim" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-teal-400">1. Projenin Genel Tanıtımı</a>
+            <a href="#calisma-prensibi" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-teal-400">2. Projenin Çalışma Prensibi</a>
+            <a href="#kullanim-alanlari" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-teal-400">3. Geliştirilen Ürün ve Kullanım Alanları</a>
+            <a href="#katkilar" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-teal-400">4. Çevresel ve Ekonomik Katkılar</a>
+            <a href="#yenilikci-vizyon" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-teal-400">5 & 6. Yenilikçi Yön ve Vizyon</a>
+            <a href="#satin-alma" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-sky-300 bg-sky-500/10">Ticari Ürün & Satın Alma</a>
+            <a href="#takim" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-teal-300 bg-teal-500/10">DOOM Takımı</a>
+        </div>
+    </header>
+
+    <!-- Hero (Giriş) Bölümü -->
+    <section class="relative pt-28 pb-20 md:pt-36 md:pb-24 overflow-hidden">
+        <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[90vw] max-w-4xl h-80 bg-gradient-to-r from-sky-500/15 via-teal-500/15 to-emerald-500/15 blur-3xl rounded-full pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Kategori Üst Etiketi -->
+            <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/90 border border-teal-500/30 text-teal-300 text-xs sm:text-sm font-semibold tracking-wider uppercase mb-6">
+                <span>PROJE TANITIMI</span>
+                <span class="text-slate-600">•</span>
+                <span>ÇEVRE TEKNOLOJİLERİ</span>
+                <span class="text-slate-600">•</span>
+                <span>SÜRDÜRÜLEBİLİR ŞEHİRCİLİK</span>
+            </div>
+
+            <!-- Ana Başlık -->
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-tight max-w-5xl mx-auto mb-6">
+                <span class="bg-gradient-to-r from-sky-400 via-teal-300 to-emerald-400 bg-clip-text text-transparent">DOOMCOOL</span> — Kentsel Isı Adası Etkisini Azaltan Akıllı Yüzey Teknolojisi
+            </h1>
+
+            <!-- Giriş Özeti (Metne Birebir Sadık) -->
+            <p class="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed mb-10">
+                Kentsel Isı Adası Etkisini Azaltan Akıllı Yüzey Teknolojisi, şehirlerde giderek artan sıcaklık problemini azaltmayı hedefleyen, yenilikçi ve çevre odaklı bir malzeme geliştirme projesidir.
+            </p>
+
+            <!-- Eylem Butonları -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#satin-alma" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-sky-500 to-teal-500 hover:from-sky-400 hover:to-teal-400 text-slate-950 font-bold text-base shadow-lg shadow-teal-500/25 transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    DOOMCOOL Satın Al / Teklif Al
+                </a>
+                <a href="#genel-tanitim" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-base border border-slate-700 transition-all flex items-center justify-center gap-2">
+                    <span>Proje Metnini İncele</span>
+                    <i class="fa-solid fa-arrow-down text-teal-400"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. Projenin Genel Tanıtımı -->
+    <section id="genel-tanitim" class="py-20 bg-slate-900/40 border-y border-slate-800/70">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="p-7 sm:p-10 rounded-3xl bg-slate-900 border border-slate-800 shadow-xl space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-bold uppercase tracking-wider">
+                    1. Projenin Genel Tanıtımı
+                </div>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-white leading-tight">
+                    Kentsel Isı Adası (Urban Heat Island) Problemine Karşı Çözüm
+                </h2>
+                <div class="space-y-4 text-slate-300 text-base sm:text-lg leading-relaxed">
+                    <p>
+                        Kentsel Isı Adası Etkisini Azaltan Akıllı Yüzey Teknolojisi, şehirlerde giderek artan sıcaklık problemini azaltmayı hedefleyen, yenilikçi ve çevre odaklı bir malzeme geliştirme projesidir.
+                    </p>
+                    <p>
+                        Günümüzde beton, asfalt, çatı ve diğer yapı yüzeyleri güneş ışınlarını emerek gün boyunca ısınmakta ve depoladıkları ısıyı çevrelerine yaymaktadır. Bu durum, şehir merkezlerinin çevrelerindeki kırsal alanlara kıyasla daha yüksek sıcaklıklara ulaşmasına neden olmaktadır. Bu olaya <strong class="text-white">Kentsel Isı Adası (Urban Heat Island)</strong> adı verilmektedir.
+                    </p>
+                    <p class="p-5 rounded-2xl bg-teal-500/10 border border-teal-500/30 text-slate-100">
+                        Projemizin temel amacı, yapı yüzeylerinin güneş enerjisini daha az emmesini sağlayarak şehirlerin aşırı ısınmasını önlemeye yardımcı olacak özel bir yüzey ve yapı malzemesi geliştirmektir.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Projenin Çalışma Prensibi -->
+    <section id="calisma-prensibi" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-teal-500/10 border border-teal-500/20 text-teal-400 text-xs font-bold uppercase tracking-wider mb-3">
+                    2. Projenin Çalışma Prensibi
+                </div>
+                <h2 class="font-display font-bold text-2xl sm:text-4xl text-white mb-4">
+                    Malzeme Teknolojileri ve Bileşenler
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg">
+                    Projemiz, birden fazla malzeme teknolojisini bir araya getirerek güneş ışınlarının yüzey üzerindeki ısıtıcı etkisini azaltmayı hedeflemektedir.
+                </p>
+            </div>
+
+            <!-- 3 Ana Bileşen Kartı (Metne Birebir Sadık) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Bileşen 1: Titanyum Dioksit -->
+                <div class="p-7 rounded-3xl bg-slate-900/90 border border-slate-800 hover:border-sky-500/50 transition-all shadow-lg">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 text-xl font-bold">
+                            TiO₂
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-sky-500/10 text-sky-300 text-xs font-semibold">Yansıtıcılık</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-3">
+                        Titanyum dioksit (TiO₂)
+                    </h3>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Güneş ışınlarının özellikle görünür bölgedeki kısmını yansıtma özelliği sayesinde yüzeyin güneş enerjisini emmesini azaltmaya yardımcı olur. Projenin yansıtıcılık yaklaşımının temel bileşenlerinden biridir.
+                    </p>
+                </div>
+
+                <!-- Bileşen 2: Seramik Mikro Kürecikler -->
+                <div class="p-7 rounded-3xl bg-slate-900/90 border border-slate-800 hover:border-teal-500/50 transition-all shadow-lg">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-teal-500/15 border border-teal-500/30 flex items-center justify-center text-teal-400 text-2xl">
+                            <i class="fa-solid fa-atom"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-teal-500/10 text-teal-300 text-xs font-semibold">Isıl Performans</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-3">
+                        Seramik mikro kürecikler
+                    </h3>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Özel yapıları sayesinde malzemenin ısıl özelliklerini iyileştirmeyi hedefler. Yüzeyden ve yapı elemanlarından gerçekleşen ısı transferinin azaltılmasına katkıda bulunabilecek bileşenlerdir.
+                    </p>
+                </div>
+
+                <!-- Bileşen 3: Siloksan Katkısı -->
+                <div class="p-7 rounded-3xl bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 transition-all shadow-lg">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-2xl">
+                            <i class="fa-solid fa-droplet-slash"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-300 text-xs font-semibold">Yardımcı Bileşen</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-3">
+                        Siloksan katkısı
+                    </h3>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Malzemenin yüzey özelliklerini ve dış ortam koşullarına karşı dayanıklılığını geliştirmek amacıyla değerlendirilen bileşendir. Projede doğrudan ısı yalıtım maddesi olarak değil, yardımcı kimyasal bileşen olarak ele alınmaktadır.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Birlikte Kullanım Cümlesi (Metne Birebir Sadık) -->
+            <div class="mt-10 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-slate-900 via-teal-950/40 to-slate-900 border border-teal-500/30 text-center max-w-4xl mx-auto">
+                <p class="text-slate-200 text-base sm:text-lg font-medium leading-relaxed">
+                    Bu bileşenlerin birlikte kullanılmasıyla hem güneş ışınlarını yansıtabilen hem de ısıl performansı iyileştirilmiş bir yapı yüzeyi geliştirilmesi amaçlanmaktadır.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Geliştirilen Ürün ve Kullanım Alanları -->
+    <section id="kullanim-alanlari" class="py-20 bg-slate-900/40 border-y border-slate-800/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-3">
+                    3. Geliştirilen Ürün ve Kullanım Alanları
+                </div>
+                <h2 class="font-display font-bold text-2xl sm:text-4xl text-white mb-4">
+                    Farklı Kentsel Yüzeylerde Uygulanabilir Teknoloji
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg">
+                    Proje kapsamında geliştirilen yaklaşım, yalnızca tek bir yapı türüne yönelik değildir. Farklı kentsel yüzeylerde uygulanabilecek bir teknoloji oluşturulması hedeflenmektedir.
+                </p>
+            </div>
+
+            <!-- 4 Kullanım Alanı Kartı (Metne Birebir Sadık) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Çatılar -->
+                <div class="p-6 rounded-3xl bg-slate-900 border border-slate-800 hover:border-sky-400/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-sky-400 flex items-center justify-center text-xl mb-5 group-hover:bg-sky-500 group-hover:text-slate-950 transition-colors">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2">Çatılar</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Güneş ışınlarının yansıtılmasını destekleyen serin çatı yüzeyleri.
+                    </p>
+                </div>
+
+                <!-- Yaya Yolları -->
+                <div class="p-6 rounded-3xl bg-slate-900 border border-slate-800 hover:border-teal-400/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-teal-500/15 text-teal-400 flex items-center justify-center text-xl mb-5 group-hover:bg-teal-500 group-hover:text-slate-950 transition-colors">
+                        <i class="fa-solid fa-person-walking"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2">Yaya yolları</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Yüzey sıcaklığının azaltılmasına yönelik beton uygulamaları.
+                    </p>
+                </div>
+
+                <!-- Bina Cepheleri -->
+                <div class="p-6 rounded-3xl bg-slate-900 border border-slate-800 hover:border-cyan-400/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center text-xl mb-5 group-hover:bg-cyan-500 group-hover:text-slate-950 transition-colors">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2">Bina cepheleri</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Dış cephelerde ısıl performansı iyileştirmeyi amaçlayan uygulamalar.
+                    </p>
+                </div>
+
+                <!-- Kent Meydanları -->
+                <div class="p-6 rounded-3xl bg-slate-900 border border-slate-800 hover:border-emerald-400/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl mb-5 group-hover:bg-emerald-500 group-hover:text-slate-950 transition-colors">
+                        <i class="fa-solid fa-archway"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2">Kent meydanları</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Geniş kentsel yüzeylerde güneş kaynaklı ısınmayı azaltmaya yönelik çözümler.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Projenin Çevresel ve Ekonomik Katkıları -->
+    <section id="katkilar" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-teal-500/10 border border-teal-500/20 text-teal-400 text-xs font-bold uppercase tracking-wider mb-3">
+                    4. Projenin Çevresel ve Ekonomik Katkıları
+                </div>
+                <h2 class="font-display font-bold text-2xl sm:text-4xl text-white mb-3">
+                    Daha Yaşanabilir Şehirlerin Oluşturulmasına Katkı
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg">
+                    Projemiz yalnızca bir yapı malzemesi geliştirmeyi değil, aynı zamanda daha yaşanabilir şehirlerin oluşturulmasına katkı sağlamayı amaçlamaktadır.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Madde 1 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-temperature-arrow-down"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-base mb-1.5">Kentsel sıcaklıkların azaltılması</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">Güneş enerjisinin yüzeyler tarafından emilmesini azaltarak ısı adası etkisinin hafifletilmesine katkı sağlayabilir.</p>
+                    </div>
+                </div>
+
+                <!-- Madde 2 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-teal-500/15 text-teal-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-base mb-1.5">Enerji tasarrufu potansiyeli</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">Binaların soğutma ihtiyacını ve dolayısıyla klima kullanımını azaltmaya yardımcı olabilir.</p>
+                    </div>
+                </div>
+
+                <!-- Madde 3 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-base mb-1.5">Sürdürülebilir şehircilik</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">İklim değişikliğine uyumlu yapı teknolojilerinin geliştirilmesini destekler.</p>
+                    </div>
+                </div>
+
+                <!-- Madde 4 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-base mb-1.5">Ekonomik avantaj</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">Uzun vadede soğutma giderlerinin düşürülmesi ve yapıların enerji performansının iyileştirilmesi hedeflenir.</p>
+                    </div>
+                </div>
+
+                <!-- Madde 5 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 flex items-start gap-4 md:col-span-2 lg:col-span-2">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-base mb-1.5">Geniş uygulama alanı</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">Farklı yapı yüzeylerine uyarlanabilecek bir teknoloji altyapısı sunar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Projenin Yenilikçi Yönü & 6. Projenin Vizyonu -->
+    <section id="yenilikci-vizyon" class="py-20 bg-slate-900/40 border-y border-slate-800/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- 5. Projenin Yenilikçi Yönü -->
+                <div class="p-7 sm:p-9 rounded-3xl bg-slate-900 border border-slate-800 flex flex-col justify-between space-y-5">
+                    <div class="space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-bold uppercase tracking-wider">
+                            5. Projenin Yenilikçi Yönü
+                        </div>
+                        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+                            Bütünleşik Malzeme Bilimi Yaklaşımı
+                        </h2>
+                        <p class="text-slate-300 leading-relaxed">
+                            Projenin en önemli özelliği, tek başına beyaz boya veya klasik ısı yalıtım malzemesi kullanmak yerine, farklı fiziksel ve kimyasal özelliklere sahip bileşenleri bir araya getiren bütünleşik bir yaklaşım benimsemesidir.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed">
+                            Titanyum dioksitin yansıtıcı özelliği, seramik mikro küreciklerin ısıl performansa yönelik katkısı ve siloksan bileşeninin yardımcı yüzey özellikleri bir araya getirilerek çok yönlü bir malzeme sistemi oluşturulması hedeflenmektedir.
+                        </p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 text-sm text-slate-300">
+                        Bu yaklaşım, mevcut yapı malzemelerinin geliştirilmesine ve kentsel iklim sorunlarına malzeme bilimi üzerinden çözüm üretilmesine odaklanmaktadır.
+                    </div>
+                </div>
+
+                <!-- 6. Projenin Vizyonu -->
+                <div class="p-7 sm:p-9 rounded-3xl bg-gradient-to-br from-teal-950/60 via-slate-900 to-sky-950/60 border border-teal-500/30 flex flex-col justify-between space-y-5">
+                    <div class="space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-teal-500/20 border border-teal-400/30 text-teal-300 text-xs font-bold uppercase tracking-wider">
+                            6. Projenin Vizyonu
+                        </div>
+                        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+                            İklim Dostu ve Verimli Kentsel Yüzeyler
+                        </h2>
+                        <p class="text-slate-200 leading-relaxed">
+                            Vizyonumuz, geleceğin şehirlerinde yalnızca binaları değil, bütün kentsel yüzeyleri daha verimli ve iklim dostu hâle getirmektir.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed">
+                            Geliştirdiğimiz teknolojinin ilerleyen aşamalarda yapı sektöründe kullanılabilecek, farklı yüzeylere uygulanabilen ve seri üretime uygun bir ürüne dönüştürülmesi hedeflenmektedir.
+                        </p>
+                    </div>
+                    <blockquote class="p-5 rounded-2xl bg-slate-950/80 border-l-4 border-teal-400 text-teal-200 font-medium italic text-sm sm:text-base">
+                        “Daha serin şehirler, daha az enerji tüketimi ve daha sürdürülebilir bir gelecek için malzeme teknolojisini kullanıyoruz.”
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ticari Ürün Tanıtımı ve Satın Alma / Teklif Yapılandırıcı -->
+    <section id="satin-alma" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                
+                <!-- Sol Kolon: Ticari İnternet Sitesi İçin Kısa Ürün Açıklaması (Metne Birebir Sadık) -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-sky-500/15 border border-sky-500/30 text-sky-300 text-xs font-bold uppercase tracking-wider">
+                        Ticari Ürün Tanıtımı
+                    </div>
+                    <h2 class="font-display font-bold text-2xl sm:text-4xl text-white leading-tight">
+                        DOOMCOOL (CoolSurface) – Akıllı Serin Yüzey Teknolojisi
+                    </h2>
+                    <p class="text-lg font-semibold text-teal-300">
+                        Şehirlerin aşırı ısınmasına karşı yenilikçi bir çözüm!
+                    </p>
+                    <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                        DOOMCOOL (CoolSurface), titanyum dioksit, seramik mikro kürecikler ve yardımcı siloksan bileşenlerini temel alan özel bir malzeme geliştirme yaklaşımıdır. Güneş ışınlarının yüzeyler tarafından emilmesini azaltmayı ve yapıların ısıl performansını iyileştirmeyi hedefler.
+                    </p>
+                    <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                        Çatılardan bina cephelerine, beton yüzeylerden kentsel alanlara kadar geniş bir kullanım potansiyeline sahip olan bu teknoloji, sürdürülebilir şehircilik anlayışını malzeme bilimiyle buluşturur.
+                    </p>
+                    <div class="p-5 rounded-2xl bg-slate-900 border border-teal-500/30">
+                        <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+                            <strong class="text-teal-400">Amacımız:</strong> Şehirlerin daha az ısınmasına, binaların daha verimli olmasına ve geleceğin daha yaşanabilir hâle gelmesine katkı sağlamak.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sağ Kolon: Satın Alma / Sipariş & Teklif Yapılandırıcı -->
+                <div class="lg:col-span-7">
+                    <div class="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-slate-800 pb-5 mb-6">
+                            <div>
+                                <h3 class="font-display font-bold text-xl text-white">DOOMCOOL Satın Alma & Sipariş Talebi</h3>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1">Uygulama yüzeyi ve alan miktarını (m²) seçerek sipariş talebinizi oluşturun.</p>
+                            </div>
+                            <div class="w-11 h-11 rounded-2xl bg-teal-500/15 text-teal-400 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-cart-plus"></i>
+                            </div>
+                        </div>
+
+                        <form id="purchase-form" class="space-y-5">
+                            <!-- 1. Yüzey / Uygulama Alanı Seçimi -->
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">1. Uygulama Yüzeyi Seçiniz</label>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="surfaceType" value="Çatı Kaplaması" data-rate="180" class="peer sr-only" checked>
+                                        <div class="p-3.5 rounded-2xl border border-slate-800 bg-slate-950/80 flex items-center justify-between peer-checked:border-teal-400 peer-checked:bg-teal-500/10 transition-all">
+                                            <div>
+                                                <span class="text-sm font-semibold text-white block">Çatı Kaplaması</span>
+                                                <span class="text-xs text-slate-400">Serin çatı yüzeyleri</span>
+                                            </div>
+                                            <span class="text-xs font-bold text-teal-400">₺180 / m²</span>
+                                        </div>
+                                    </label>
+
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="surfaceType" value="Yaya Yolu Betonu" data-rate="150" class="peer sr-only">
+                                        <div class="p-3.5 rounded-2xl border border-slate-800 bg-slate-950/80 flex items-center justify-between peer-checked:border-teal-400 peer-checked:bg-teal-500/10 transition-all">
+                                            <div>
+                                                <span class="text-sm font-semibold text-white block">Yaya Yolu Betonu</span>
+                                                <span class="text-xs text-slate-400">Beton uygulamaları</span>
+                                            </div>
+                                            <span class="text-xs font-bold text-teal-400">₺150 / m²</span>
+                                        </div>
+                                    </label>
+
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="surfaceType" value="Bina Cephe Kaplaması" data-rate="195" class="peer sr-only">
+                                        <div class="p-3.5 rounded-2xl border border-slate-800 bg-slate-950/80 flex items-center justify-between peer-checked:border-teal-400 peer-checked:bg-teal-500/10 transition-all">
+                                            <div>
+                                                <span class="text-sm font-semibold text-white block">Bina Cephe Kaplaması</span>
+                                                <span class="text-xs text-slate-400">Dış cephe uygulamaları</span>
+                                            </div>
+                                            <span class="text-xs font-bold text-teal-400">₺195 / m²</span>
+                                        </div>
+                                    </label>
+
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="surfaceType" value="Kent Meydanı Uygulaması" data-rate="165" class="peer sr-only">
+                                        <div class="p-3.5 rounded-2xl border border-slate-800 bg-slate-950/80 flex items-center justify-between peer-checked:border-teal-400 peer-checked:bg-teal-500/10 transition-all">
+                                            <div>
+                                                <span class="text-sm font-semibold text-white block">Kent Meydanı Uygulaması</span>
+                                                <span class="text-xs text-slate-400">Geniş kentsel yüzeyler</span>
+                                            </div>
+                                            <span class="text-xs font-bold text-teal-400">₺165 / m²</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- 2. Uygulama Alanı (m²) ve Tahmini Ambalaj Miktarı -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="area-m2" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">2. Uygulama Alanı (m²)</label>
+                                    <div class="flex items-center">
+                                        <button type="button" id="m2-minus" class="px-4 py-3 rounded-l-xl bg-slate-950 border border-slate-700 text-slate-300 hover:text-white font-bold">-10</button>
+                                        <input id="area-m2" type="number" min="1" max="100000" value="100" class="w-full py-3 text-center bg-slate-950 border-y border-slate-700 text-white font-semibold text-sm focus:outline-none">
+                                        <button type="button" id="m2-plus" class="px-4 py-3 rounded-r-xl bg-slate-950 border border-slate-700 text-slate-300 hover:text-white font-bold">+10</button>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Önerilen Ürün Miktarı</label>
+                                    <div class="px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-sm text-slate-200 flex items-center justify-between">
+                                        <span>20 L DOOMCOOL Kova:</span>
+                                        <span id="bucket-count" class="font-bold text-sky-400">2 Adet (40 L)</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 3. Müşteri / Belediye / Kurum İletişim Bilgileri -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="buyer-name" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Ad Soyad / Kurum Adı</label>
+                                    <input id="buyer-name" type="text" required placeholder="Örn: Çankaya Belediyesi / Ali Kaya" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-teal-400">
+                                </div>
+                                <div>
+                                    <label for="buyer-contact" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">E-Posta veya Telefon</label>
+                                    <input id="buyer-contact" type="text" required placeholder="ornek@kurum.gov.tr" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-teal-400">
+                                </div>
+                            </div>
+
+                            <!-- Toplam Hesaplama Kutusu -->
+                            <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                <div>
+                                    <span class="text-xs text-slate-400 block">Seçilen Uygulama Özeti</span>
+                                    <span id="summary-line" class="text-sm font-medium text-slate-200">Çatı Kaplaması • 100 m²</span>
+                                </div>
+                                <div class="sm:text-right">
+                                    <span class="text-xs text-slate-400 block">Toplam Tahmini Tutar</span>
+                                    <span id="total-cost" class="font-display font-extrabold text-2xl text-teal-400">₺18.000</span>
+                                </div>
+                            </div>
+
+                            <!-- Sepete Ekle / Sipariş Talebi Oluştur Butonu -->
+                            <button type="submit" class="w-full py-4 rounded-2xl bg-gradient-to-r from-sky-500 to-teal-500 hover:from-sky-400 hover:to-teal-400 text-slate-950 font-bold text-base shadow-lg shadow-teal-500/20 transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                <span>Sepete Ekle / Sipariş Talebi Oluştur</span>
+                            </button>
+                        </form>
+
+                        <!-- Onay Mesajı (Modal / Toast) -->
+                        <div id="order-toast" class="hidden mt-6 p-5 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-200 space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-base flex items-center gap-2 text-emerald-300">
+                                    <i class="fa-solid fa-circle-check"></i> DOOMCOOL Sipariş Talebiniz Oluşturuldu!
+                                </span>
+                                <button type="button" id="dismiss-toast" class="text-xs text-emerald-300 hover:underline">Kapat</button>
+                            </div>
+                            <p id="toast-message" class="text-sm leading-relaxed text-slate-200"></p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DOOM Takımı Bölümü -->
+    <section id="takim" class="py-20 bg-slate-900/40 border-t border-slate-800/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-teal-500/10 border border-teal-500/20 text-teal-400 text-xs font-bold uppercase tracking-wider mb-3">
+                    Proje Ekibi
+                </div>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mb-3">
+                    DOOM Takımı
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg">
+                    DOOMCOOL — Kentsel Isı Adası Etkisini Azaltan Akıllı Yüzey Teknolojisi proje ekibimiz.
+                </p>
+            </div>
+
+            <!-- Takım Üyeleri -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Hasan Alp Sırakaya -->
+                <div class="p-6 rounded-3xl bg-slate-900 border border-slate-800 hover:border-teal-400/50 transition-all text-center group shadow-lg">
+                    <div class="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-sky-500 to-teal-500 p-0.5 mb-5 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full rounded-2xl bg-slate-950 flex items-center justify-center font-display font-extrabold text-xl text-teal-300">
+                            HAS
+                        </div>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-1">Hasan Alp Sırakaya</h3>
+                    <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-teal-400 text-xs font-semibold">DOOM Takım Üyesi</span>
+                </div>
+
+                <!-- Salih Deniz Sancar -->
+                <div class="p-6 rounded-3xl bg-slate-900 border border-slate-800 hover:border-teal-400/50 transition-all text-center group shadow-lg">
+                    <div class="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-teal-500 to-emerald-500 p-0.5 mb-5 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full rounded-2xl bg-slate-950 flex items-center justify-center font-display font-extrabold text-xl text-emerald-300">
+                            SDS
+                        </div>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-1">Salih Deniz Sancar</h3>
+                    <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-emerald-400 text-xs font-semibold">DOOM Takım Üyesi</span>
+                </div>
+
+                <!-- Elif Nesibe Ünver -->
+                <div class="p-6 rounded-3xl bg-slate-900 border border-slate-800 hover:border-teal-400/50 transition-all text-center group shadow-lg">
+                    <div class="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-cyan-500 to-sky-500 p-0.5 mb-5 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full rounded-2xl bg-slate-950 flex items-center justify-center font-display font-extrabold text-xl text-sky-300">
+                            ENÜ
+                        </div>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-1">Elif Nesibe Ünver</h3>
+                    <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-sky-400 text-xs font-semibold">DOOM Takım Üyesi</span>
+                </div>
+
+                <!-- Erva Uzunkol -->
+                <div class="p-6 rounded-3xl bg-slate-900 border border-slate-800 hover:border-teal-400/50 transition-all text-center group shadow-lg">
+                    <div class="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-teal-400 to-cyan-500 p-0.5 mb-5 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full rounded-2xl bg-slate-950 flex items-center justify-center font-display font-extrabold text-xl text-cyan-300">
+                            EU
+                        </div>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-1">Erva Uzunkol</h3>
+                    <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-cyan-400 text-xs font-semibold">DOOM Takım Üyesi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="bg-slate-950 border-t border-slate-800/80 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-400 to-teal-500 flex items-center justify-center text-slate-950 font-bold">
+                    <i class="fa-solid fa-snowflake"></i>
+                </div>
+                <div>
+                    <p class="font-display font-bold text-white text-base">DOOMCOOL — Kentsel Isı Adası Etkisini Azaltan Akıllı Yüzey Teknolojisi</p>
+                    <p class="text-xs text-slate-400">PROJE TANITIMI • ÇEVRE TEKNOLOJİLERİ • SÜRDÜRÜLEBİLİR ŞEHİRCİLİK • Takım DOOM</p>
+                </div>
+            </div>
+
+            <div class="text-xs text-slate-500 text-center md:text-right">
+                <p>Hasan Alp Sırakaya • Salih Deniz Sancar • Elif Nesibe Ünver • Erva Uzunkol</p>
+                <p class="mt-1">© 2026 Takım DOOM. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- İnteraktif Özellikler İçin JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobil Menü Açma / Kapama
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Satın Alma / m² Fiyat ve Ambalaj Hesaplayıcı
+            const surfaceRadios = document.querySelectorAll('input[name="surfaceType"]');
+            const areaInput = document.getElementById('area-m2');
+            const m2Minus = document.getElementById('m2-minus');
+            const m2Plus = document.getElementById('m2-plus');
+            const bucketCountEl = document.getElementById('bucket-count');
+            const summaryLineEl = document.getElementById('summary-line');
+            const totalCostEl = document.getElementById('total-cost');
+            const purchaseForm = document.getElementById('purchase-form');
+            const orderToast = document.getElementById('order-toast');
+            const toastMessage = document.getElementById('toast-message');
+            const dismissToast = document.getElementById('dismiss-toast');
+
+            function getSelectedSurface() {
+                const selected = document.querySelector('input[name="surfaceType"]:checked');
+                return {
+                    name: selected ? selected.value : 'Çatı Kaplaması',
+                    rate: selected ? parseInt(selected.getAttribute('data-rate'), 10) : 180
+                };
+            }
+
+            function updateCalculator() {
+                const surface = getSelectedSurface();
+                let m2 = parseInt(areaInput.value, 10);
+                if (isNaN(m2) || m2 < 1) {
+                    m2 = 1;
+                    areaInput.value = 1;
+                }
+
+                // Her 50 m² için 1 adet 20 Litrelik DOOMCOOL kovası hesaplanır
+                const buckets = Math.max(1, Math.ceil(m2 / 50));
+                const liters = buckets * 20;
+                const totalPrice = m2 * surface.rate;
+
+                bucketCountEl.textContent = `${buckets} Adet (${liters} L)`;
+                summaryLineEl.textContent = `${surface.name} • ${m2.toLocaleString('tr-TR')} m²`;
+                totalCostEl.textContent = `₺${totalPrice.toLocaleString('tr-TR')}`;
+            }
+
+            m2Minus.addEventListener('click', () => {
+                const current = parseInt(areaInput.value, 10) || 10;
+                areaInput.value = Math.max(1, current - 10);
+                updateCalculator();
+            });
+
+            m2Plus.addEventListener('click', () => {
+                const current = parseInt(areaInput.value, 10) || 0;
+                areaInput.value = current + 10;
+                updateCalculator();
+            });
+
+            surfaceRadios.forEach(radio => radio.addEventListener('change', updateCalculator));
+            areaInput.addEventListener('input', updateCalculator);
+
+            purchaseForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const buyerName = document.getElementById('buyer-name').value.trim();
+                const buyerContact = document.getElementById('buyer-contact').value.trim();
+                const summary = summaryLineEl.textContent;
+                const buckets = bucketCountEl.textContent;
+                const total = totalCostEl.textContent;
+
+                toastMessage.textContent = `Sayın ${buyerName}, "${summary}" (${buckets} - ${total}) için DOOMCOOL sipariş ve teklif talebiniz başarıyla alınmıştır. Ekibimiz en kısa sürede ${buyerContact} üzerinden sizinle iletişime geçecektir.`;
+                orderToast.classList.remove('hidden');
+            });
+
+            dismissToast.addEventListener('click', () => {
+                orderToast.classList.add('hidden');
+            });
+
+            updateCalculator();
+        });
+    </script>
+</body>
+</html>
